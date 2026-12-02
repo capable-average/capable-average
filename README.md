@@ -95,5 +95,5 @@
 <details>
   <summary></summary>
   
-  [![My Last.fm](https://lastfm-recently-played.vercel.app/api?user=Sumit2002&show_user=footer&footer_style=compact_stats&bg_color=000000&width=600)](https://www.last.fm/user/Sumit2002)
+  [![My Last.fm](https://lastfm-recently-played.vercel.app/api?user=capable_average&show_user=footer&footer_style=compact_stats&bg_color=000000&width=600)](https://www.last.fm/user/capable_average)
 </details>
